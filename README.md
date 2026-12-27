@@ -52,3 +52,5 @@ An end-to-end data platform on AWS for a fictional streaming service. Daily JSON
 | **Hardware** | SystemVerilog, MATLAB, Vivado, QuestaSim |
 
 🌍 Cairo, Egypt · Arabic (native) · English (excellent) · Spanish (moderate)
+
+📫 **[yousefoza12@gmail.com](mailto:yousefoza12@gmail.com)**
