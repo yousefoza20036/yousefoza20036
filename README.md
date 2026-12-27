@@ -1,6 +1,6 @@
 # Hi, I'm Youssef Hussein 👋
 
-**Data Engineer** · AWS data platforms · AI automation · Electronics engineering background (Cairo University)
+**Data Engineer** · AWS data platforms · AI automation · Electronics and Communication Engineering graduate, Cairo University
 
 I build data platforms on AWS that turn messy raw files into tested, trusted dashboards. I also build AI agents and automation workflows with LLMs, RAG and the Model Context Protocol (MCP).
 
@@ -53,4 +53,4 @@ An end-to-end data platform on AWS for a fictional streaming service. Daily JSON
 
 🌍 Cairo, Egypt · Arabic (native) · English (excellent) · Spanish (moderate)
 
-📫 **[yousefoza12@gmail.com](mailto:yousefoza12@gmail.com)**
+📫 **[LinkedIn](https://www.linkedin.com/in/yousef-mohamed-2662003oza)** · **[yousefoza12@gmail.com](mailto:yousefoza12@gmail.com)**
